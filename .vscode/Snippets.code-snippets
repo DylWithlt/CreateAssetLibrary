@@ -1,0 +1,11 @@
+{	
+	"new module": { // Defines new module.
+		"prefix": "module",
+		"body": [
+            "local $1 = {}\n",
+			"function $1:Start() end\n",
+            "return $1"
+		],
+		"description": "creates new module functionality"
+	},
+}
