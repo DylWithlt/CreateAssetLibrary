@@ -1,4 +1,4 @@
-local Janitor = require(script.Parent.Parent.packages.Janitor)
+local Janitor = require(script.Parent.Parent.Packages.Janitor)
 
 local visualizer = {}
 visualizer.janitor = Janitor.new()

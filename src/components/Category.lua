@@ -1,4 +1,4 @@
-local Janitor = require(script.Parent.Parent.packages.Janitor)
+local Janitor = require(script.Parent.Parent.Packages.Janitor)
 local buttons = require(script.Parent.Buttons)
 local paths = require(script.Parent.Parent.config.paths)
 

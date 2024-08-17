@@ -1,0 +1,15 @@
+{
+    "name": "GlobalEditPlugin",
+    "tree": {
+        "$className": "Actor",
+        "ReplicatedStorage": {
+            "$className": "ReplicatedStorage",
+            "Plugin": {
+                "$path": "src",
+                "Packages": {
+                    "$path": "Packages"
+                }
+            }
+        }
+    }
+}

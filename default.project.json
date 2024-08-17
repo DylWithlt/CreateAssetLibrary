@@ -1,16 +1,11 @@
 {
     "name": "Plugin",
     "tree": {
-        "$className": "DataModel",
-        "ReplicatedStorage": {
-            "PropHunt": {
-                "Loader": {
-                    "$path": "src/Loader",
-                    "$ignoreUnknownInstances": true
-                },
-
-                "$ignoreUnknownInstances": true,
-                "$className": "Model"
+        "$className": "Actor",
+        "Plugin": {
+            "$path": "src",
+            "Packages": {
+                "$path": "Packages"
             }
         }
     }

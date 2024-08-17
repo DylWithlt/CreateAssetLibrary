@@ -1,5 +1,6 @@
 local Selection = game:GetService("Selection")
-local Fusion = require(script.Parent.Parent.packages.Fusion)
+
+local Fusion = require(script.Parent.Parent.Packages.Fusion)
 local icons = require(script.Parent.Parent.icons)
 
 local Hydrate = Fusion.Hydrate

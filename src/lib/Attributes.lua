@@ -47,7 +47,7 @@ function attributeLibrary.getAllAttributes()
 			end
 
 			att[name] = {}
-			print(instance.Name)
+			-- print(instance.Name)
 			table.insert(att[name], instance)
 		end
 	end

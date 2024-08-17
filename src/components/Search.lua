@@ -1,7 +1,7 @@
 local AttributeSearch = require(script.Parent.Parent.lib.Attributes)
 
 local Buttons = require(script.Parent.Buttons)
-local Janitor = require(script.Parent.Parent.packages.Janitor)
+local Janitor = require(script.Parent.Parent.Packages.Janitor)
 local Visualizer = require(script.Parent.Visualizer)
 local paths = require(script.Parent.Parent.config.paths)
 

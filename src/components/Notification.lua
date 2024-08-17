@@ -1,5 +1,5 @@
-local Fusion = require(script.Parent.Parent.packages.Fusion)
-local Janitor = require(script.Parent.Parent.packages.Janitor)
+local Fusion = require(script.Parent.Parent.Packages.Fusion)
+local Janitor = require(script.Parent.Parent.Packages.Janitor)
 
 local Hydrate = Fusion.Hydrate
 local Value = Fusion.Value
