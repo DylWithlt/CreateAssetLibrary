@@ -7,4 +7,4 @@ realm = "shared"
 [dependencies]
 Promise = "evaera/promise@4.0.0"
 Janitor = "howmanysmall/janitor@1.16.0"
-Fusion = "mattschrubb/fusion@1.2.5"
+Fusion = "elttob/fusion@0.3.0"

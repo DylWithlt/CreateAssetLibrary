@@ -1,1 +1,1 @@
-return require(script.Parent._Index["mattschrubb_fusion@1.2.5"]["fusion"])
+return require(script.Parent._Index["elttob_fusion@0.3.0"]["fusion"])
